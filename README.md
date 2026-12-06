@@ -1,14 +1,20 @@
 <h1 align="center">Hi, I’m Rounak Neema 👋</h1>
 
 <h3 align="center">
-I like understanding how systems work under the hood and what happens when they break.
+DevOps, cloud infrastructure, and site reliability
 </h3>
 
 <p align="center">
-Final-year Computer Science student at NMIMS University, exploring systems, infrastructure, and security by building, breaking, and fixing things rather than relying only on theory.
+Final-year B.Tech Computer Science student at NMIMS, graduating in June 2027. Open to six-month internships in India.
 </p>
 
 ---
+
+## Selected work
+
+- [PipelineForge](https://rounakneema.in/projects/pipelineforge): a GitOps and Kubernetes lab for repeatable builds, container checks, and deployment.
+- [SPQR pull request #1992](https://github.com/pg-sharding/spqr/pull/1992): added four router-throughput fields in Go and revised the change through maintainer review. Merged February 2026.
+- [Portfolio](https://rounakneema.in/) · [Projects](https://rounakneema.in/projects)
 
 ## 🧠 What I’m focused on right now
 
