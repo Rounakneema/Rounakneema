@@ -1,111 +1,47 @@
-<h1 align="center">Hi, I’m Rounak Neema 👋</h1>
+# Rounak Neema
 
-<h3 align="center">
-DevOps, cloud infrastructure, and site reliability
-</h3>
+**DevOps, cloud infrastructure, and site reliability**
 
-<p align="center">
-Final-year B.Tech Computer Science student at NMIMS, graduating in June 2027. Open to six-month internships in India.
-</p>
+I build small systems to see how networks, deployment pipelines, and operational tools behave under real constraints. I’m a final-year B.Tech Computer Science student at NMIMS, graduating in June 2027 and open to six-month internships in India.
 
----
+[Portfolio](https://rounakneema.in/portfolio) · [Hiring overview](https://rounakneema.in/hire) · [Engineering notes](https://rounakneema.in/blog) · [LinkedIn](https://www.linkedin.com/in/rnks23)
 
-## Selected work
+## Pick a route through my work
 
-- [PipelineForge](https://rounakneema.in/projects/pipelineforge): a GitOps and Kubernetes lab for repeatable builds, container checks, and deployment.
-- [SPQR pull request #1992](https://github.com/pg-sharding/spqr/pull/1992): added four router-throughput fields in Go and revised the change through maintainer review. Merged February 2026.
-- [Portfolio](https://rounakneema.in/) · [Projects](https://rounakneema.in/projects)
+<details open>
+<summary><strong>Review my work in two minutes</strong></summary>
 
-## 🧠 What I’m focused on right now
+- **PipelineForge** walks through a repeatable route from a Go service to a local Kubernetes deployment, including container checks and a rollback exercise. [Read the case study](https://rounakneema.in/projects/pipelineforge)
+- **SPQR** is an upstream contribution to a PostgreSQL sharding router. I added four request-throughput fields in Go and revised the change through maintainer review. [Read the merged pull request](https://github.com/pg-sharding/spqr/pull/1992)
+- **Hiring overview** brings together skills, project evidence, and internship details. [Open the hiring overview](https://rounakneema.in/hire)
 
-- Understanding how **networks, operating systems, and infrastructure components** interact in real environments  
-- Learning **security fundamentals** by actively breaking systems and reasoning about failures  
-- Building **small but meaningful security and systems tools**, primarily in **Go**  
-- Developing a strong foundation for **Infrastructure, DevOps, and Cloud Security** roles  
+</details>
 
-I care less about buzzwords and more about **why things behave the way they do**.
+<details>
+<summary><strong>Explore the engineering lab</strong></summary>
 
----
+| Question | Work sample |
+| --- | --- |
+| How can a team reproduce a deployment and practise recovery? | [PipelineForge architecture](https://pipelineforge.rounakneema.in/architecture) |
+| How can analysts investigate unusual log activity without moving the logs? | [OSA case study](https://rounakneema.in/projects/osa) |
+| How can a team keep track of devices on a network it manages? | [Revealr case study](https://rounakneema.in/projects/revealr) |
+| How can a transit team find documents spread across formats? | [MetroMind case study](https://rounakneema.in/projects/metromind) |
 
-## 🛠️ Current Work & Experiments
+[Browse all eight case studies](https://rounakneema.in/projects)
 
-- **Revealr (Go)** — an in-progress network scanning and enumeration tool  
-  - Exploring raw packets, scan correlation, timeouts, and concurrency trade-offs  
-  - Documenting design decisions, limitations, and failures openly  
+</details>
 
-- **Systems & Networking Labs**
-  - Linux internals and process behavior  
-  - Docker fundamentals and container networking  
-  - TCP/IP behavior, firewalls, NAT, and OS-level constraints  
+<details>
+<summary><strong>Read an engineering note or try a tool</strong></summary>
 
-- **Security Learning**
-  - Reconnaissance and enumeration concepts  
-  - Understanding how misconfigurations and assumptions lead to vulnerabilities  
+- **What belongs in a Go container image?** Compare runtime compatibility, debugging, and footprint across common base images. [Read the container comparison](https://rounakneema.in/blog/posts/distroless-docker-go-apps)
+- **What does unusual log activity look like?** Explore how a simple baseline changes which events stand out. [Try the log anomaly visualizer](https://rounakneema.in/tools/log-anomaly-visualizer)
+- **What else am I learning?** Browse notes on infrastructure, systems, and security. [Open the journal](https://rounakneema.in/blog)
 
----
+</details>
 
-## 🧰 Tools & Languages
+## On my workbench
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="40" title="Go" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" title="Python" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" title="Git" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" title="Linux" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" title="Docker" />
-</p>
+I use **Go, Linux, Docker, Kubernetes, GitHub Actions, and AWS** across systems and infrastructure projects. I’m currently exploring how deployment recovery, useful telemetry, and network behaviour can be made easier to test and explain.
 
----
-
-## 📌 How to read my GitHub
-
-Most repositories here are **iterative and exploratory**.
-
-They show:
-- how I approach unfamiliar systems  
-- how I debug incorrect assumptions  
-- how my designs improve over time  
-
-This GitHub is a **technical archive**, not just a gallery of polished outcomes.
-
----
-
-## 🧭 What I’m aiming for
-
-Short term:
-- Internships / entry-level roles in **Infrastructure, DevOps, Platform, or Cloud Security**
-
-Long term:
-- Becoming a **systems-oriented security engineer** with strong fundamentals in networking, infrastructure, and automation
-
----
-
-## 🌐 Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/rnks23" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linkedIn.svg" width="35"/>
-  </a>
-  <a href="https://twitter.com/rnks__23" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="35"/>
-  </a>
-</p>
-
----
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Rounakneema&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
----
-
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Rounakneema&layout=compact" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Rounakneema&show_icons=true" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Rounakneema" />
-</p>
+For internship, infrastructure, or project conversations, [get in touch](https://rounakneema.in/contact).
